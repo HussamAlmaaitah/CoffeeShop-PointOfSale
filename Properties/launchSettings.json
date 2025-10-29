@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "CoffeShop.PointOfSale.CRUD": {
+      "commandName": "Project",
+      "workingDirectory": "C:\\Users\\hussa\\Desktop\\programming languages\\CsharpProjects\\CoffeShop.PointOfSale.CRUD\\"
+    }
+  }
+}
